@@ -1,4 +1,4 @@
-# 🧬 AmrLens AI — Flagship Health-Tech for SPIRIT 2026 (IIT BHU Varanasi)
+# 🧬 AmrLens AI — Flagship Health-Tech for SPIRIT 2026 
 
 ## 🎯 Project Overview
 AmrLens AI is a transformative clinical decision support system designed to combat the global threat of antibiotic resistance. By leveraging advanced machine learning, the platform provides real-time susceptibility predictions and medical briefings, helping clinicians move from broad-spectrum prescriptions to targeted, effective treatments.
